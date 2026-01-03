@@ -1,0 +1,65 @@
+/* ---------------------- */
+/*     GLOBAL FONT SETUP  */
+/* ---------------------- */
+
+@font-face {
+  font-family: "Bahnschrift";
+  src: url("/fonts/Bahnschrift.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Apply font to whole site */
+html, body, * {
+  font-family: "Bahnschrift", "Segoe UI", "Roboto", sans-serif !important;
+  overflow-x: hidden;
+}
+
+/* Hide Google Translate popup */
+.goog-tooltip,
+.goog-tooltip:hover {
+  display: none !important;
+}
+
+.goog-te-banner-frame {
+  display: none !important;
+}
+
+
+
+/* ---------------------- */
+/*   TAILWIND IMPORTS     */
+/* ---------------------- */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+/* ---------------------- */
+/*     SCROLLBAR HIDE     */
+/* ---------------------- */
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 1s ease-in-out;
+}
